@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Software & Mobile App Engineer Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Updated FontAwesome to include branding icons properly -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            background-color: #0f172a; /* Slate 900 */
+            color: #f8fafc; /* Slate 50 */
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-teal-500 selection:text-slate-900">
+
+    <nav class="sticky top-0 z-50 backdrop-blur-md bg-slate-900/80 border-b border-slate-800 px-6 py-4">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <span class="text-xl font-bold tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-teal-400 to-blue-500">DevPortfolio.</span>
+            <div class="space-x-6 text-sm font-medium text-slate-400">
+                <a href="#about" class="hover:text-teal-400 transition">About</a>
+                <a href="#skills" class="hover:text-teal-400 transition">Skills</a>
+                <a href="#projects" class="hover:text-teal-400 transition">Projects</a>
+                <a href="#contact" class="bg-teal-500 hover:bg-teal-600 text-slate-950 px-4 py-2 rounded-md transition duration-200">Hire Me</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="about" class="max-w-4xl mx-auto px-6 py-24 text-center md:text-left md:flex md:items-center md:justify-between gap-12">
+        <div class="space-y-6 md:w-2/3">
+            <div class="inline-block bg-teal-500/10 text-teal-400 text-xs font-semibold px-3 py-1 rounded-full border border-teal-500/20">
+                Available for Projects
+            </div>
+            <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight">
+                Full-Stack Mobile Engineer & <span class="text-transparent bg-clip-text bg-gradient-to-r from-teal-400 to-blue-500">Cloud Architect</span>
+            </h1>
+            <p class="text-lg text-slate-400 leading-relaxed">
+                I build high-performance Android, iOS, and Flutter applications backed by ultra-scalable Python backends and secure AWS cloud infrastructure. 5+ years of software design boiled down into elegant mobile ecosystems.
+            </p>
+            <div class="flex flex-wrap justify-center md:justify-start gap-4">
+                <a href="#projects" class="bg-gradient-to-r from-teal-500 to-blue-600 hover:opacity-90 text-slate-950 font-semibold px-6 py-3 rounded-lg shadow-lg transition">
+                    View My Work
+                </a>
+                <!-- Added LinkedIn button to Hero Section -->
+                <a href="YOUR_LINKEDIN_PROFILE_URL_HERE" target="_blank" class="border border-blue-500/40 text-blue-400 hover:bg-blue-500/10 px-6 py-3 rounded-lg flex items-center gap-2 transition duration-200">
+                    <i class="fa-brands fa-linkedin"></i> Connect on LinkedIn
+                </a>
+            </div>
+        </div>
+        <div class="hidden md:block w-1/3 bg-gradient-to-br from-teal-500/20 to-blue-500/20 aspect-square rounded-2xl border border-slate-800 relative overflow-hidden">
+            <div class="absolute inset-0 flex items-center justify-center text-5xl font-mono text-slate-700 select-none">&lt;/&gt;</div>
+        </div>
+    </section>
+
+    <hr class="border-slate-800 max-w-6xl mx-auto">
+
+    <section id="skills" class="max-w-6xl mx-auto px-6 py-20">
+        <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
+            <h2 class="text-3xl font-bold">My Technical Ecosystem</h2>
+            <p class="text-slate-400">Structured competency designed to handle applications end-to-end.</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-slate-800/40 border border-slate-800 p-6 rounded-xl hover:border-teal-500/40 transition">
+                <div class="w-10 h-10 bg-teal-500/10 text-teal-400 rounded-lg flex items-center justify-center mb-4 font-bold">01</div>
+                <h3 class="text-xl font-bold mb-3">Mobile Frontend</h3>
+                <ul class="space-y-2 text-slate-400 text-sm">
+                    <li><strong class="text-slate-200">Flutter:</strong> Multi-platform architecture & State Management</li>
+                    <li><strong class="text-slate-200">Android:</strong> Native Kotlin development & Jetpack Compose</li>
+                    <li><strong class="text-slate-200">iOS:</strong> Swift & modern SwiftUI implementations</li>
+                </ul>
+            </div>
+            <div class="bg-slate-800/40 border border-slate-800 p-6 rounded-xl hover:border-blue-500/40 transition">
+                <div class="w-10 h-10 bg-blue-500/10 text-blue-400 rounded-lg flex items-center justify-center mb-4 font-bold">02</div>
+                <h3 class="text-xl font-bold mb-3">Backend & Engines</h3>
+                <ul class="space-y-2 text-slate-400 text-sm">
+                    <li><strong class="text-slate-200">Python:</strong> Asynchronous FastAPI microservices & Django</li>
+                    <li><strong class="text-slate-200">APIs:</strong> Secure RESTful routing, WebSockets & GraphQL</li>
+                    <li><strong class="text-slate-200">Databases:</strong> Highly optimized PostgreSQL & NoSQL schema design</li>
+                </ul>
+            </div>
+            <div class="bg-slate-800/40 border border-slate-800 p-6 rounded-xl hover:border-purple-500/40 transition">
+                <div class="w-10 h-10 bg-purple-500/10 text-purple-400 rounded-lg flex items-center justify-center mb-4 font-bold">03</div>
+                <h3 class="text-xl font-bold mb-3">Cloud Infrastructure</h3>
+                <ul class="space-y-2 text-slate-400 text-sm">
+                    <li><strong class="text-slate-200">Compute:</strong> AWS EC2, AWS Lambda (Serverless logic)</li>
+                    <li><strong class="text-slate-200">Storage/DB:</strong> Amazon S3 buckets, AWS RDS deployments</li>
+                    <li><strong class="text-slate-200">DevOps:</strong> Docker containerization & secure IAM security mapping</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <hr class="border-slate-800 max-w-6xl mx-auto">
+
+    <!-- Case Studies / Projects Portfolio Section -->
+    <section id="projects" class="max-w-6xl mx-auto px-6 py-20">
+        <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
+            <h2 class="text-3xl font-bold">Production Projects Portfolio</h2>
+            <p class="text-slate-400">A curated showcase of applications built across Native Android, Native iOS, and Flutter Hybrid ecosystems.</p>
+        </div>
+        
+        <div class="grid md:grid-cols-3 gap-8">
+            <!-- Column 1: Flutter Framework Experience -->
+            <div class="bg-slate-800/20 border border-slate-800 rounded-xl overflow-hidden group hover:border-teal-500/40 transition flex flex-col justify-between">
+                <div>
+                    <div class="bg-gradient-to-r from-teal-950 to-slate-800 p-6 h-36 flex items-center justify-center relative">
+                        <span class="text-slate-400/10 font-mono text-7xl absolute font-bold -bottom-4 right-4">01</span>
+                        <div class="text-center z-10">
+                            <div class="text-xs uppercase tracking-wider font-semibold text-teal-400 mb-1">Hybrid Ecosystem</div>
+                            <h4 class="text-xl font-bold text-white">Flutter Applications</h4>
+                        </div>
+                    </div>
+                    <div class="p-6 space-y-4">
+                        <p class="text-xs text-slate-400 uppercase font-semibold tracking-wider">Featured Production Work:</p>
+                        <ul class="space-y-3 text-sm text-slate-300">
+                            <li class="border-b border-slate-800 pb-2">
+                                <strong class="text-white block">Ride App & Truck Loc Track</strong>
+                                <span class="text-slate-400 text-xs">Real-time GPS logistics tracking, Google Maps API optimization, and background location lifecycle execution.</span>
+                            </li>
+                            <li class="border-b border-slate-800 pb-2">
+                                <strong class="text-white block">Offset 7</strong>
+                                <span class="text-slate-400 text-xs">Custom canvas/script widget UI layouts and complex application logic management.</span>
+                            </li>
+                            <li>
+                                <strong class="text-white block">Covid Chip Detection App</strong>
+                                <span class="text-slate-400 text-xs">Integration with device hardware sensors and local SQLite caching strategies.</span>
+                            </li>
+                        </ul>
+                        <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-teal-400 bg-teal-500/5 p-2 rounded border border-teal-500/10 pt-3">
+                            <span>#Flutter</span> <span>#Dart</span> <span>#GoogleMaps</span> <span>#SQLite</span> <span>#OneSignal</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-6 pt-0">
+                    <a href="https://github.com/waseemsourcecode" target="_blank" class="text-sm font-semibold text-slate-200 hover:text-teal-400 flex items-center gap-1 group-hover:translate-x-1 transition duration-200">
+                        View Repositories &rarr;
+                    </a>
+                </div>
+            </div>
+
+            <!-- Column 2: Native iOS Experience -->
+            <div class="bg-slate-800/20 border border-slate-800 rounded-xl overflow-hidden group hover:border-purple-500/40 transition flex flex-col justify-between">
+                <div>
+                    <div class="bg-gradient-to-r from-purple-950 to-slate-800 p-6 h-36 flex items-center justify-center relative">
+                        <span class="text-slate-400/10 font-mono text-7xl absolute font-bold -bottom-4 right-4">02</span>
+                        <div class="text-center z-10">
+                            <div class="text-xs uppercase tracking-wider font-semibold text-purple-400 mb-1">Apple Systems</div>
+                            <h4 class="text-xl font-bold text-white">Native iOS Development</h4>
+                        </div>
+                    </div>
+                    <div class="p-6 space-y-4">
+                        <p class="text-xs text-slate-400 uppercase font-semibold tracking-wider">Featured Production Work:</p>
+                        <ul class="space-y-3 text-sm text-slate-300">
+                            <li class="border-b border-slate-800 pb-2">
+                                <strong class="text-white block">Truck Delivery Management</strong>
+                                <span class="text-slate-400 text-xs">Enterprise logistics platform handling heavy payload responses via Alamofire and local relational Core Data persistence.</span>
+                            </li>
+                            <li class="border-b border-slate-800 pb-2">
+                                <strong class="text-white block">Antenna Adjustment & Saloon App</strong>
+                                <span class="text-slate-400 text-xs">Hardware/sensor data processing combined with interactive UI components built via custom Storyboards.</span>
+                            </li>
+                            <li>
+                                <strong class="text-white block">Clean Phone App</strong>
+                                <span class="text-slate-400 text-xs">Optimized file utility engine emphasizing fluid multi-threaded view animations.</span>
+                            </li>
+                        </ul>
+                        <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-purple-400 bg-purple-500/5 p-2 rounded border border-purple-500/10 pt-3">
+                            <span>#Swift</span> <span>#SwiftUI</span> <span>#Storyboard</span> <span>#CoreData</span> <span>#Alamofire</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-6 pt-0">
+                    <a href="https://github.com/waseemsourcecode" target="_blank" class="text-sm font-semibold text-slate-200 hover:text-purple-400 flex items-center gap-1 group-hover:translate-x-1 transition duration-200">
+                        View Repositories &rarr;
+                    </a>
+                </div>
+            </div>
+
+            <!-- Column 3: Native Android Experience -->
+            <div class="bg-slate-800/20 border border-slate-800 rounded-xl overflow-hidden group hover:border-blue-500/40 transition flex flex-col justify-between">
+                <div>
+                    <div class="bg-gradient-to-r from-blue-950 to-slate-800 p-6 h-36 flex items-center justify-center relative">
+                        <span class="text-slate-400/10 font-mono text-7xl absolute font-bold -bottom-4 right-4">03</span>
+                        <div class="text-center z-10">
+                            <div class="text-xs uppercase tracking-wider font-semibold text-blue-400 mb-1">Android Ecosystem</div>
+                            <h4 class="text-xl font-bold text-white">Native Android Development</h4>
+                        </div>
+                    </div>
+                    <div class="p-6 space-y-4">
+                        <p class="text-xs text-slate-400 uppercase font-semibold tracking-wider">Featured Production Work:</p>
+                        <ul class="space-y-3 text-sm text-slate-300">
+                            <li class="border-b border-slate-800 pb-2">
+                                <strong class="text-white block">Hospital Management System</strong>
+                                <span class="text-slate-400 text-xs">High-security local processing built with XML layouts, modern Jetpack frameworks, and reactive Room Database structures.</span>
+                            </li>
+                            <li class="border-b border-slate-800 pb-2">
+                                <strong class="text-white block">Global Football & Hey Brazil</strong>
+                                <span class="text-slate-400 text-xs">Dynamic, media-rich sports portals pulling global configurations smoothly through Retrofit network pipelines.</span>
+                            </li>
+                            <li>
+                                <strong class="text-white block">AI & Real-Time Utilities</strong>
+                                <span class="text-slate-400 text-xs">Custom implementations involving 1-to-1 secure chat threads, Firebase integrations, and LLM text generation prompts.</span>
+                            </li>
+                        </ul>
+                        <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-blue-400 bg-blue-500/5 p-2 rounded border border-blue-500/10 pt-3">
+                            <span>#Kotlin</span> <span>#Jetpack</span> <span>#Retrofit</span> <span>#RoomDB</span> <span>#Firebase</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-6 pt-0">
+                    <a href="https://github.com/waseemsourcecode" target="_blank" class="text-sm font-semibold text-slate-200 hover:text-blue-400 flex items-center gap-1 group-hover:translate-x-1 transition duration-200">
+                        View Repositories &rarr;
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-slate-950 border-t border-slate-800 py-16 text-center px-6">
+        <div class="max-w-3xl mx-auto space-y-6">
+            <h3 class="text-2xl font-bold">Ready to kick off your development project?</h3>
+            <p class="text-slate-400 text-sm max-w-md mx-auto">
+                Let's transition your mobile application idea into scalable, live source code deployment.
+            </p>
+            <div class="pt-4 flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="YOUR_UPWORK_PROFILE_LINK_HERE" target="_blank" class="w-full sm:w-auto bg-teal-500 hover:bg-teal-600 text-slate-950 font-bold px-6 py-3 rounded-lg shadow-lg flex items-center justify-center gap-2 transition duration-200">
+                    <i class="fa-solid fa-briefcase"></i> Hire Me On Upwork
+                </a>
+                <!-- Added LinkedIn button to Footer Grid -->
+                <a href="YOUR_LINKEDIN_PROFILE_URL_HERE" target="_blank" class="w-full sm:w-auto bg-slate-900 border border-slate-700 hover:border-slate-500 text-blue-400 font-semibold px-6 py-3 rounded-lg shadow-lg flex items-center justify-center gap-2 transition duration-200">
+                    <i class="fa-brands fa-linkedin"></i> Verified LinkedIn
+                </a>
+                <a href="https://github.com/waseemsourcecode" target="_blank" class="w-full sm:w-auto border border-slate-700 hover:border-slate-500 bg-slate-900 px-6 py-3 rounded-lg flex items-center justify-center gap-2 transition duration-200">
+                    <i class="fa-brands fa-github"></i> Inspect My Repositories
+                </a>
+            </div>
+            <p class="text-xs text-slate-600 pt-12">&copy; 2026 Developer Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
