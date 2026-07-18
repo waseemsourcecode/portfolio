@@ -1,0 +1,197 @@
+{
+  "introduction": {
+    "name": "Waseem Siddiqi",
+    "title": "Mobile App Architect & Full-Stack Engineer",
+    "status": "Available for New Projects",
+    "tagline": "Crafting delightful mobile experiences & robust backend solutions.",
+    "bio": "I specialize in creating fluid cross-platform mobile apps, native iOS/Android applications, and scalable backend infrastructure. 5+ years of software design turned into clean, modern mobile ecosystems.",
+    "location": "Global / Remote",
+    "socialLinks": {
+      "linkedin": "https://linkedin.com/in/YOUR_LINKEDIN_USERNAME",
+      "github": "https://github.com/waseemsourcecode",
+      "upwork": "https://upwork.com/freelancers/YOUR_UPWORK_ID",
+      "email": "waseem@example.com"
+    }
+  },
+  "apps": [
+    {
+      "id": "app-1",
+      "name": "Ride App & Truck Loc Track",
+      "tagline": "Real-time logistics & fleet tracking platform",
+      "description": "High-performance logistics mobile app built with Flutter. Integrates real-time GPS fleet tracking, Google Maps API route optimization, background location lifecycle handling, and instant alert notifications.",
+      "category": "Logistics & Tracking",
+      "icon": "fa-solid fa-truck-fast",
+      "accentColor": "pink",
+      "techStack": [
+        "Flutter",
+        "Dart",
+        "Google Maps API",
+        "Firebase",
+        "SQLite",
+        "OneSignal"
+      ],
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.example.trucktrack",
+      "appStoreUrl": "https://apps.apple.com/app/id1234567890"
+    },
+    {
+      "id": "app-2",
+      "name": "Offset 7",
+      "tagline": "Interactive custom canvas & widget studio",
+      "description": "A feature-rich creative utility app leveraging custom graphics rendering, touch gesture logic, and complex state management to deliver smooth UI customization.",
+      "category": "Productivity & Design",
+      "icon": "fa-solid fa-paintbrush",
+      "accentColor": "purple",
+      "techStack": [
+        "Flutter",
+        "Custom Painters",
+        "Provider",
+        "Dart",
+        "Hive DB"
+      ],
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.example.offset7",
+      "appStoreUrl": "https://apps.apple.com/app/id2345678901"
+    },
+    {
+      "id": "app-3",
+      "name": "Truck Delivery Management",
+      "tagline": "Enterprise iOS freight delivery suite",
+      "description": "Native iOS mobile application built for heavy logistics payload routing. Features Alamofire HTTP pipelines, offline Core Data persistence, and multi-threaded background sync.",
+      "category": "Enterprise Logistics",
+      "icon": "fa-solid fa-boxes-packing",
+      "accentColor": "blue",
+      "techStack": [
+        "Swift",
+        "SwiftUI",
+        "CoreData",
+        "Alamofire",
+        "iOS SDK"
+      ],
+      "playStoreUrl": "",
+      "appStoreUrl": "https://apps.apple.com/app/id3456789012"
+    },
+    {
+      "id": "app-4",
+      "name": "Covid Chip Detection App",
+      "tagline": "Hardware sensor diagnostic reader",
+      "description": "Hardware-connected diagnostic mobile utility that interfaces with medical detection sensors via Bluetooth, caching micro-payloads locally for offline analysis.",
+      "category": "Healthcare Tech",
+      "icon": "fa-solid fa-microchip",
+      "accentColor": "teal",
+      "techStack": [
+        "Machine Learning",
+        "Flutter",
+        "Bluetooth LE",
+        "SQLite",
+        "REST APIs"
+      ],
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.example.chipdetect",
+      "appStoreUrl": ""
+    }
+  ],
+  "clientProjects": [
+    {
+      "id": "client-1",
+      "clientName": "Global Health Corp",
+      "projectTitle": "Hospital Management System",
+      "clientType": "Healthcare Client",
+      "category": "Native Android",
+      "description": "Developed a high-security mobile clinic management app for hospital staff. Built with Kotlin and Room Database for reliable offline patient intake and real-time record synchronization.",
+      "techStack": [
+        "Kotlin",
+        "Jetpack Compose",
+        "Room DB",
+        "Retrofit",
+        "Coroutines"
+      ],
+      "highlights": [
+        "Offline-first patient record caching",
+        "HIPAA-compliant local encryption",
+        "Reactive UI with Jetpack Compose"
+      ],
+      "projectUrl": "https://github.com/waseemsourcecode"
+    },
+    {
+      "id": "client-2",
+      "clientName": "AntennaTech Solutions",
+      "projectTitle": "Antenna Adjustment & Field Utility",
+      "clientType": "Telecommunications Client",
+      "category": "Native iOS",
+      "description": "Created a precision field engineering tool for signal calibration. Utilizes iPhone gyroscope & compass hardware sensors paired with interactive custom Storyboard views.",
+      "techStack": [
+        "Swift",
+        "CoreLocation",
+        "CoreMotion",
+        "Storyboards",
+        "UIKit"
+      ],
+      "highlights": [
+        "Real-time sensor calibration UI",
+        "Sub-degree hardware telemetry readings",
+        "Offline azimuth reporting"
+      ],
+      "projectUrl": "https://github.com/waseemsourcecode"
+    },
+    {
+      "id": "client-3",
+      "clientName": "Sports Media Network",
+      "projectTitle": "Global Football & Hey Brazil",
+      "clientType": "Media & Entertainment Client",
+      "category": "Android Native & Backend",
+      "description": "Built dynamic sports streaming and live-score reporting portals. Integrated Retrofit pipelines, Firebase push updates, and rich media caching engines for high-traffic live match coverage.",
+      "techStack": [
+        "Kotlin",
+        "Retrofit2",
+        "Firebase Cloud Messaging",
+        "ExoPlayer",
+        "Python FastAPI"
+      ],
+      "highlights": [
+        "Live push alerts with low latency",
+        "High-throughput match data caching",
+        "Seamless media streaming UI"
+      ],
+      "projectUrl": "https://github.com/waseemsourcecode"
+    },
+    {
+      "id": "client-4",
+      "clientName": "StylistHub",
+      "projectTitle": "Saloon & Appointment Booking Platform",
+      "clientType": "Service Marketplace Client",
+      "category": "iOS & Backend",
+      "description": "Engineered an end-to-end appointment scheduling solution for beauty salons, including customer calendar booking, push notifications, and payment processing integrations.",
+      "techStack": [
+        "Swift",
+        "SwiftUI",
+        "Node.js",
+        "Stripe API",
+        "APNs"
+      ],
+      "highlights": [
+        "Instant booking reservation engine",
+        "Stripe in-app payment integration",
+        "Custom calendar picker layout"
+      ],
+      "projectUrl": "https://github.com/waseemsourcecode"
+    },
+    {
+      "id": "client-5",
+      "clientName": "Clean Mobility Tools",
+      "projectTitle": "Clean Phone Storage Engine",
+      "clientType": "Utility App Client",
+      "category": "Native iOS Utility",
+      "description": "Developed a lightweight storage optimization utility focusing on fluid multi-threaded file analysis, duplicate photo detection, and cache cleanup.",
+      "techStack": [
+        "Swift",
+        "Grand Central Dispatch",
+        "Photos Framework",
+        "UIKit"
+      ],
+      "highlights": [
+        "Multi-threaded background file scanner",
+        "Ultra-fast duplicate image matching",
+        "Marshmallow fluid UI animation"
+      ],
+      "projectUrl": "https://github.com/waseemsourcecode"
+    }
+  ]
+}
